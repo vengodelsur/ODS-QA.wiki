@@ -1,1 +1,2 @@
 Welcome to the ODS-QA wiki!
+Дамп ОДС https://opendatascience.slack.com/files/U04URBM8V/FSRD4NVLN/opendatascience_slack_export_mar_12_2015_-_jan_14_2020.zip в канале #proj_ods_introspect
